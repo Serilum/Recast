@@ -1,7 +1,7 @@
 package com.serilum.recast;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.recast.neoforge.events.NeoForgeRecastEvent;
 import com.serilum.recast.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

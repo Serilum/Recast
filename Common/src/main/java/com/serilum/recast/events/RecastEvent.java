@@ -1,7 +1,7 @@
 package com.serilum.recast.events;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.BlockPosFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.BlockPosFunctions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
