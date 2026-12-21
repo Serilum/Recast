@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "recast",
-  "version": "3.8",
+  "version": "3.9",
 
   "name": "Recast",
   "description": "Automatically re-casts the fishing rod for a player when they catch an item.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.5"
   },
 
   "custom": {
